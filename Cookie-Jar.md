@@ -1,5 +1,3 @@
-# Cookie Jar
-
 ## Table of Contents
 
 * [[About]]
