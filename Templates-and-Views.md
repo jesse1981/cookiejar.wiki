@@ -1,0 +1,14 @@
+Controllers that are to have a GUI, **extend** off the template [[component]].  From here, you can specify a view, and an optional template to house it in.  For example:
+
+    class help extends template {
+        public function index() {
+            $this->setView('help','_help.php');
+        }
+    }
+
+The **setView** is a function off the template class, and has two parameters:
+
+1 View Name: This will load the file **template.php** from the directory: */views/<view_name>/*
+2 Template file: This will load the filename specified from the *templates* directory
+
+It is important to note that the view is loaded first. A great common practice is to use the template function **loadPartialView** which will take the contents of the given path to a variable.  This way, as part of your template, you can place the name of the variable in the HTML block where it is designated to go.
