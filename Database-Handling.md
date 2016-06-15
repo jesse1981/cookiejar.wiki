@@ -24,3 +24,5 @@ And then in the controller, you can have:
 
     $db = getOtherConnection("MyOtherConnection")
     ...
+
+And it will return the same object with a connection to that particular database.
