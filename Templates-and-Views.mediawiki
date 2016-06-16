@@ -6,7 +6,7 @@ Controllers that are to have a GUI, '''extend''' off the template [[Component Cl
         }
     }
 
-The '''setView'''is a function off the template class, and has two parameters:
+The '''setView''' is a function off the template class, and has two parameters:
 
 * View Name: This will load the file '''template.php'''from the directory: ''/views/[veiw_name]/''
 * Template file: This will load the filename specified from the ''templates'' directory (optional)
