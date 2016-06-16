@@ -1,1 +1,6 @@
-Welcome to the cookiejar wiki!
+## Table of Contents
+
+* [[About]]
+* [[Configuration]]
+* [[Database Handling]]
+* [[Templates and Views]]
