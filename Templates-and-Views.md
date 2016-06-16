@@ -1,4 +1,4 @@
-Controllers that are to have a GUI, **extend** off the template [[component]].  From here, you can specify a view, and an optional template to house it in.  For example:
+Controllers that are to have a GUI, **extend** off the template [[Component Classes|component]].  From here, you can specify a view, and an optional template to house it in.  For example:
 
     class help extends template {
         public function index() {
