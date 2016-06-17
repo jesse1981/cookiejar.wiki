@@ -3,7 +3,7 @@ This is one of the first loaded from the index.  It sets up the following items:
 * [http://php.net/manual/en/function.session-cache-limiter.php Session Cache Limiter] (nocache)
 * UTC Date/Time Zone
 * PHP INI Upload Temp Directory
-* Loading the [[settings.ini]] to global constants
+* Loading the '''[[Configuration|settings.ini]]''' to global constants
 * Additional global contants:
 ** EXECUTED_DATE
 ** EXECUTED_TIME
