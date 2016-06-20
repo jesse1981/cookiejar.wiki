@@ -14,3 +14,4 @@ These are both part of the [[Component Classes]].  If selected for ldap, there i
     LDAP_DOMAINNAME="host.com.au"
     LDAP_BASEDN="DC=host,DC=com,DC=au"
 
+Currently, when using the database method, the table is hard coded to query the ''users'' table, but this will later be changed to be configured via the settings.
