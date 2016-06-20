@@ -1,0 +1,36 @@
+= RPM Packages =
+
+== Overview ==
+
+RPM's ([http://en.wikipedia.org/wiki/RPM_Package_Manager Redhat Package Manager]) are addons which can be installed in Linux to give more services to PHP.
+
+== Interbase ==
+
+  '''Package:''' http://pkgs.org/centos-5/epel-i386/php-interbase-5.1.6-5.el5.i386.rpm.html
+  '''Repository:''' http://dl.fedoraproject.org/pub/epel/5/i386/
+
+  '''Package:''' http://pkgs.org/centos-5/epel-i386/php53-interbase-5.3.3-1.el5.i386.rpm.html
+  '''Repository:''' http://dl.fedoraproject.org/pub/epel/5/i386/
+
+You will probably get the following dependency fail when installing this RPM:
+
+  Requires: php-api = 20041225
+      Installed: php-common-5.3.3-3.el6_2.8.x86_64 (@updates)
+      php-api = 20090626
+
+Follow these directions to resolve before trying again.
+
+  http://mattiasgeniar.be/2012/06/06/dependency-fail-on-php-api-when-installing-php-mcrypt-or-php-mhash-from-epel-on-centos-6/
+
+When everything is installed (including prerequisites), restart the ''httpd'' service.
+
+=== Prerequisites ===
+
+==== Firebird ====
+
+  '''Package:''' http://pkgs.org/centos-6/epel-i386/firebird-2.5.2.26539.0-3.el6.i686.rpm.html
+  '''Repository:''' https://dl.fedoraproject.org/pub/epel/6/i386/
+
+== MSSQL ==
+
+  '''Download:''' ftp://195.220.108.108/linux/epel/6/x86_64/php-mssql-5.3.3-3.el6.x86_64.rpm
