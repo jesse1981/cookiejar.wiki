@@ -1,0 +1,16 @@
+You can switch between two different modes of authentication, through a table of users in the system's database, or through Active Directory (LDAP).  The setting for which class is done via the '''settings.ini''':
+
+    [Auth]
+    ;AUTH_CLASS="user_ladp"
+    AUTH_CLASS="user_database"
+
+These are both part of the [[Component Classes]].  If selected for ldap, there is another section of the configuration done here:
+
+    [LDAP]
+    LDAP_PORT=389
+    LDAP_LDAPS=636
+    LDAP_SUFFIX="@host.com.au"
+    LDAP_DOMAIN_CONTROLLERS="192.168.1.5"
+    LDAP_DOMAINNAME="host.com.au"
+    LDAP_BASEDN="DC=host,DC=com,DC=au"
+
