@@ -4,4 +4,5 @@
 * [[Configuration]]
 * [[Component Classes]]
 * [[Database Handling]]
+* [[User Authentication]]
 * [[Templates and Views]]
